@@ -1,5 +1,5 @@
 """
-code signal in memory database
+in memory database
 
 Level 1
 The basic level of the in-memory database contains records.

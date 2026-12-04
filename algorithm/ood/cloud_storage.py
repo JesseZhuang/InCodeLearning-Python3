@@ -1,5 +1,5 @@
 """
-code signal, cloud storage
+cloud storage
 Level 1
 The cloud storage system should support file manipulation.
 • ADD_FILE <name> ‹size> — should add a new file name to the storage. size is the amount of memory required in bytes.

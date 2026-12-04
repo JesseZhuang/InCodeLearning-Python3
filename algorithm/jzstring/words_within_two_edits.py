@@ -7,6 +7,7 @@ class Solution:
     For each pair, count character mismatches and check if <= 2.
     Time O(q*d*m) where q=len(queries), d=len(dictionary), m=word length.
     Space O(1) extra.
+    127 ms, 19.15mb
     """
 
     def twoEditWords(self, queries: list[str], dictionary: list[str]) -> list[str]:
@@ -25,6 +26,7 @@ class Solution2:
 
     Time O(d*m) to build trie, O(q * 26^2 * m) worst case to query (pruned).
     Space O(d*m) for the trie.
+    28ms, 21.28mb
     """
 
     def twoEditWords(self, queries: list[str], dictionary: list[str]) -> list[str]:
