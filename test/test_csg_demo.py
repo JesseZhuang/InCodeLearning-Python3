@@ -1,9 +1,9 @@
 import unittest
 
-from algorithm.ood.codesignal_demo import solution
+from algorithm.ood.csg_demo import solution
 
 
-class TestCodeSignalDemo(unittest.TestCase):
+class TestCsgDemo(unittest.TestCase):
 
     def test_solution_level1(self):
         cases = [["ADD", "10"],
