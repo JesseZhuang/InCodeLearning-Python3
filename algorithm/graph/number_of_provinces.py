@@ -1,7 +1,5 @@
 """LeetCode 547. Number of Provinces."""
 
-from collections import deque
-
 
 class Solution:
     """DFS on adjacency matrix."""
@@ -14,6 +12,7 @@ class Solution:
             if not visited[i]:
                 count += 1
                 stack = [i]
+                visited[i] = True
                 while stack:  # O(n) total across all DFS calls
                     node = stack.pop()
                     for j in range(n):  # O(n) neighbors
